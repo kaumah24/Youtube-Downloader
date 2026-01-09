@@ -1,0 +1,8 @@
+{
+  "name": "VortexDL - AI-Powered Video Suite",
+  "description": "A modern, sleek YouTube video downloader and AI analyzer interface. Extract metadata, simulate high-speed downloads, and generate AI summaries of any video using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
